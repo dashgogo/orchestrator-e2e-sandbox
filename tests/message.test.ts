@@ -6,6 +6,11 @@ describe("createMessage", () => {
     expect(createMessage("Orchestrator")).toBe("Hello, Orchestrator!");
   });
 
+  it("uses a custom punctuation mark", () => {
+    expect(createMessage("Orchestrator", "?")).toBe("Hello, Orchestrator?");
+    expect(createMessage("Orchestrator", ".")).toBe("Hello, Orchestrator.");
+  });
+
   it("normalizes surrounding whitespace", () => {
     expect(createMessage("  Codex  ")).toBe("Hello, Codex!");
   });
