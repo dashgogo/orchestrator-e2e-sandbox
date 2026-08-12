@@ -6,6 +6,17 @@ describe("createMessage", () => {
     expect(createMessage("Orchestrator")).toBe("Hello, Orchestrator!");
   });
 
+  it("uses a custom punctuation mark", () => {
+    expect(createMessage("Orchestrator", "?")).toBe("Hello, Orchestrator?");
+    expect(createMessage("Orchestrator", ".")).toBe("Hello, Orchestrator.");
+  });
+
+  it("rejects whitespace-only punctuation", () => {
+    expect(() => createMessage("Orchestrator", "   ")).toThrow(
+      "punctuation must not be empty",
+    );
+  });
+
   it("normalizes surrounding whitespace", () => {
     expect(createMessage("  Codex  ")).toBe("Hello, Codex!");
   });
