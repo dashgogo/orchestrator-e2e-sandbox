@@ -4,6 +4,8 @@ Minimal TypeScript fixture for the AI Development Orchestrator Golden Path E2E.
 Its purpose is to exercise real GitHub Issue, branch, Draft PR, Actions, Review,
 and Rework flows without depending on a production codebase.
 
+Production URL: [https://ai-development-orchestrator-pro.vercel.app](https://ai-development-orchestrator-pro.vercel.app)
+
 ## Quality gates
 
 ```bash
