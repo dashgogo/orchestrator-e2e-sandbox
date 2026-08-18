@@ -1,5 +1,11 @@
 import { describe, expect, it } from "vitest";
-import { createMessage } from "../src/message.js";
+import { createMessage, GREETING_PREFIX } from "../src/message.js";
+
+describe("GREETING_PREFIX", () => {
+  it("exports the greeting prefix", () => {
+    expect(GREETING_PREFIX).toBe("Hello, ");
+  });
+});
 
 describe("createMessage", () => {
   it("creates a greeting for a name", () => {
