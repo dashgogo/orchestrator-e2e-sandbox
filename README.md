@@ -1,5 +1,7 @@
 # Orchestrator E2E Sandbox
 
+Golden Path fixture for AI Development Orchestrator Pro (Management + Worker smoke).
+
 Minimal TypeScript fixture for the AI Development Orchestrator Golden Path E2E.
 Its purpose is to exercise real GitHub Issue, branch, Draft PR, Actions, Review,
 and Rework flows without depending on a production codebase.
