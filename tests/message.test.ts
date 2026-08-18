@@ -6,6 +6,12 @@ describe("createMessage", () => {
     expect(createMessage("Orchestrator")).toBe("Hello, Orchestrator!");
   });
 
+  it("appends an optional suffix", () => {
+    expect(createMessage("Orchestrator", " :)")).toBe(
+      "Hello, Orchestrator! :)",
+    );
+  });
+
   it("normalizes surrounding whitespace", () => {
     expect(createMessage("  Codex  ")).toBe("Hello, Codex!");
   });
