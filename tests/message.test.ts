@@ -6,6 +6,14 @@ describe("createMessage", () => {
     expect(createMessage("Orchestrator")).toBe("Hello, Orchestrator!");
   });
 
+  it("creates a greeting with a question mark", () => {
+    expect(createMessage("Orchestrator", "?")).toBe("Hello, Orchestrator?");
+  });
+
+  it("creates a greeting with a period", () => {
+    expect(createMessage("Orchestrator", ".")).toBe("Hello, Orchestrator.");
+  });
+
   it("normalizes surrounding whitespace", () => {
     expect(createMessage("  Codex  ")).toBe("Hello, Codex!");
   });
